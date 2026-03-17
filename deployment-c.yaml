@@ -1,0 +1,27 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app: frontend
+  name: frontend
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: frontend
+  strategy: {}
+  template:
+    metadata:
+      labels:
+        app: frontend
+    spec:
+      containers:
+      - image: tnak32/ods-django:latest
+        name: frontend
+        env:
+        - name: OBD
+          value: "http://obd:8000"
+        - name: CAP
+          value: "http://img-cap:8001"
+        resources: {}
+status: {}

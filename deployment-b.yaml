@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app: cap-class
+  name: cap-class
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: cap-class
+  strategy: {}
+  template:
+    metadata:
+      labels:
+        app: cap-class
+    spec:
+      containers:
+      - image: khangtruong1108/image-cap-class:gen-3.0
+        name: image-cap-class
+        resources: {}
+status: {}
