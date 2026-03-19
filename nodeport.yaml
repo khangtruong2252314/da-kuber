@@ -6,13 +6,13 @@ metadata:
   name: nodeport
 spec:
   ports:
-  - name: 5000-5000
-    port: 5000
+  - name: 80-80
+    port: 80
     protocol: TCP
-    targetPort: 5000
+    targetPort: 80
     nodePort: 30000
   selector:
-    app: frontend
+    app: nginx
   type: NodePort
 status:
   loadBalancer: {}
