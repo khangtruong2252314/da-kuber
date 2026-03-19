@@ -16,7 +16,7 @@ spec:
         app: nginx
     spec:
       containers:
-      - image: khangtruong1108/da-kuber:nginx-3.0
+      - image: khangtruong1108/da-kuber:nginx-7.0
         name: da-kuber
         resources: {}
 status: {}
