@@ -18,6 +18,7 @@ spec:
       containers:
       - image: tnak32/ods-django:latest
         name: frontend
+        imagePullPolicy: Always
         env:
         - name: OBD
           value: "http://obd:8000"
