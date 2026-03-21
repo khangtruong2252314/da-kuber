@@ -18,5 +18,8 @@ spec:
       containers:
       - image: khangtruong1108/image-cap-class:gen-3.0
         name: image-cap-class
+        envFrom:
+        - secretRef:
+            name: api-key 
         resources: {}
 status: {}
