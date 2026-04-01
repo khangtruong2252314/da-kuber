@@ -16,7 +16,7 @@ spec:
         app: frontend
     spec:
       containers:
-      - image: tnak32/ods-django:latest
+      - image: khangtruong1108/da-kuber:ui
         name: frontend
         imagePullPolicy: Always
         env:
