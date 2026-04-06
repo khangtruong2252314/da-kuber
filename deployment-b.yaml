@@ -18,6 +18,7 @@ spec:
       containers:
       - image: khangtruong1108/image-cap-class:stable
         name: image-cap-class
+        imagePullPolicy: Always
         envFrom:
         - secretRef:
             name: api-key 

@@ -18,5 +18,6 @@ spec:
       containers:
       - image: khangtruong1108/obd:image
         name: obd
+        imagePullPolicy: Always
         resources: {}
 status: {}
